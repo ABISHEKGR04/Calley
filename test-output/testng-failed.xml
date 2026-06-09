@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [CalleyTeamsFullSetupSuite]" guice-stage="DEVELOPMENT" verbose="2">
+  <test thread-count="5" name="Registration Tests(failed)" verbose="2">
+    <classes>
+      <class name="RegistrationTest">
+        <methods>
+          <include name="testUserRegistration"/>
+          <include name="launchBrowser"/>
+          <include name="loadProperties"/>
+          <include name="tearDown"/>
+          <include name="flushReports"/>
+          <include name="initReports"/>
+        </methods>
+      </class> <!-- RegistrationTest -->
+    </classes>
+  </test> <!-- Registration Tests(failed) -->
+  <test thread-count="5" name="Full Setup Tests(failed)" verbose="2">
+    <classes>
+      <class name="FullSetupTest">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="testAddAgent"/>
+          <include name="loadProperties"/>
+          <include name="tearDown"/>
+          <include name="flushReports"/>
+          <include name="initReports"/>
+          <include name="testCSVUpload"/>
+        </methods>
+      </class> <!-- FullSetupTest -->
+    </classes>
+  </test> <!-- Full Setup Tests(failed) -->
+</suite> <!-- Failed suite [CalleyTeamsFullSetupSuite] -->

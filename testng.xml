@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    Calley Teams Full Setup – TestNG Suite
+    Run order:
+      1. RegistrationTest  (priority 1) – registers a new user
+      2. FullSetupTest     (priority 2-4) – login → add agent → CSV upload
+-->
+<suite name="CalleyTeamsFullSetupSuite" verbose="2" parallel="none">
+
+    <test name="Registration Tests">
+        <classes>
+            <class name="RegistrationTest"/>
+        </classes>
+    </test>
+
+    <test name="Full Setup Tests">
+        <classes>
+            <class name="FullSetupTest"/>
+        </classes>
+    </test>
+
+</suite>
